@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Puzzle Slider Game</title>
+  <link rel="stylesheet" href="puzzle.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="game-header">
+      <h1 class="game-title">🧹 Puzzle Slider</h1>
+    </div>
+
+    <div class="game-stats">
+      <div class="stat-item">
+        <div class="stat-label">Time</div>
+        <div class="stat-value" id="timer">00:00</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">Moves</div>
+        <div class="stat-value" id="moves">0</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">Best Time</div>
+        <div class="stat-value" id="best-time">--:--</div>
+      </div>
+    </div>
+
+    <div class="difficulty-selector">
+      <button class="difficulty-btn active" data-size="3">Easy (3×3)</button>
+      <button class="difficulty-btn" data-size="4">Medium (4×4)</button>
+      <button class="difficulty-btn" data-size="5">Hard (5×5)</button>
+    </div>
+
+    <div class="controls">
+      <button class="control-btn" id="new-game">New Game</button>
+      <button class="control-btn" id="shuffle">Shuffle</button>
+      <button class="control-btn" id="solve">Auto Solve</button>
+    </div>
+
+    <div class="success-message" id="success-message">
+      🎉 Congratulations! Puzzle Solved! 🎉
+    </div>
+
+    <div class="puzzle-container">
+      <div class="puzzle-grid" id="puzzle-grid"></div>
+    </div>
+
+    <div class="hint-container">
+      <button class="hint-btn" id="hint-btn">💡 Get Hint</button>
+      <div class="hint-message" id="hint-message"></div>
+    </div>
+  </div>
+
+  <script src="puzzle.js"></script>
+</body>
+</html>
